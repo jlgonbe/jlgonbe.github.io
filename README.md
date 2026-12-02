@@ -28,7 +28,9 @@ Sitio estático construido con **HTML5, CSS3 y JavaScript vanilla**. Sin framewo
 
 ```text
 jlgonbe.github.io/
-├── index.html                       # Página principal (1 sola página)
+├── index.html                       # Portada (landing de la Bitácora)
+├── about/index.html                 # Sobre mí
+├── 404.html                         # Página de error
 ├── site.webmanifest                 # PWA manifest
 ├── params.json                      # Configuración GitHub Pages
 ├── .github/workflows/

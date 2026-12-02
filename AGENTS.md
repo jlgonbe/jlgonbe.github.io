@@ -5,8 +5,8 @@ decisiones de diseño/marca, ver [`DECISIONS.md`](DECISIONS.md).
 
 ## Qué es esto
 
-Sitio web personal estático de José Luis González Beltrán. Landing de una sola página centrada
-en captar suscriptores a la newsletter **Bitácora de un Ingeniero de Software** (Substack).
+Sitio web personal estático de José Luis González Beltrán: una portada centrada en captar suscriptores a la newsletter **Bitácora de un Ingeniero de Software** (Substack), y la página `/about/`
+(quién soy y qué hago), que sustituye a about.me.
 Desplegado en GitHub Pages en `https://jlgonbe.github.io`.
 
 ## Stack
@@ -18,7 +18,9 @@ Desplegado en GitHub Pages en `https://jlgonbe.github.io`.
 ## Estructura relevante
 
 ```text
-index.html                          # Página única
+index.html                          # Portada (landing de la Bitácora)
+about/index.html                    # Sobre mí: quién soy, qué hago, trayectoria (ProfilePage JSON-LD)
+404.html                            # Página de error de Pages
 robots.txt · sitemap.xml            # SEO canónico
 site.webmanifest                    # PWA manifest
 .github/workflows/
