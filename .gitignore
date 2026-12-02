@@ -4,3 +4,6 @@
 
 # macOS
 .DS_Store
+
+# Salida de scripts/build-site.sh (se genera en CI)
+_site/
