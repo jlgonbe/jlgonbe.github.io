@@ -25,6 +25,7 @@ site.webmanifest                    # PWA manifest
   pages.yml                         # Deploy a GitHub Pages (Node 24)
   refresh-substack-feed.yml         # Cron 1×/día que refresca el feed
 scripts/refresh-substack-feed.mjs   # Fetch Substack → JSON estático
+scripts/build-site.sh               # Copia a _site/ solo los ficheros públicos (allowlist)
 assets/css/style.css                # Estilos (vanilla)
 assets/js/main.js                   # Lee el JSON local del feed y renderiza
 assets/data/substack-feed.json      # Snapshot generado por la Action
@@ -39,7 +40,17 @@ python3 -m http.server 8000        # http://localhost:8000
 
 # Refrescar el feed manualmente (mejor desde IP residencial; ver nota 403)
 node scripts/refresh-substack-feed.mjs
+
+# Generar exactamente lo que se publica y servirlo
+sh scripts/build-site.sh && cd _site && python3 -m http.server 8000
 ```
+
+## Qué se publica (allowlist)
+
+Pages publica solo `_site/`, generado por `scripts/build-site.sh`: `index.html`, `about/`,
+`404.html`, `robots.txt`, `sitemap.xml`, `site.webmanifest` y `assets/` sin `originals/`.
+Todo lo demás (`AGENTS.md`, `DECISIONS.md`, `README.md`, `scripts/`) queda solo en el repo.
+Una página o fichero público nuevo **debe añadirse a la lista del script**, o no saldrá.
 
 ## Convenciones (respetar)
 

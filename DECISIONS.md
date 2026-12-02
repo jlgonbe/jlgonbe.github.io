@@ -65,6 +65,10 @@ Dos paletas namespaceadas deliberadamente separadas (contraste identidad persona
   `pages-build-deployment`). Actions Node 24: `checkout@v6` + `configure-pages@v6` +
   `upload-pages-artifact@v5` + `deploy-pages@v5`. Sin warnings de deprecation Node 20.
 - Requiere **Settings → Pages → Source = "GitHub Actions"** y **Workflow permissions = Read and write**.
+- **Solo se publica una allowlist** (2026-12-02): `pages.yml` sube `_site/`, generado por
+  `scripts/build-site.sh`. Antes subía la raíz (`path: .`) y quedaban públicos `DECISIONS.md`,
+  `README.md`, `scripts/` y las imágenes `originals/`. Las notas internas del repo no deben
+  acabar nunca en el sitio.
 - Concurrency `group: pages`, `cancel-in-progress: false`.
 
 ## SEO
