@@ -95,6 +95,6 @@ Dos paletas namespaceadas deliberadamente separadas (contraste identidad persona
 Fase 1 (realineamiento + técnica) está completa. Pendiente y sin fecha:
 
 - **Fase 2 — Captación**: lead magnet "Criterio bajo presión", sección "Empieza por aquí",
-  página `/about` propia, analytics.
+  analytics. (Página `/about` propia: hecha el 2026-12-02; sustituye a about.me.)
 - **Fase 3 — Escalado (Q3–Q4 2026)**: landing infoproducto Tech Lead, muro de testimonios,
   Schema.org, modo oscuro, mirror SEO de posts con `rel=canonical`.

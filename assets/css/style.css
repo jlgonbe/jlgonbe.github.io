@@ -425,6 +425,58 @@ h3 {
   color: #9AC8E2;
 }
 
+/* Línea profesional del hero (portada y /about/) */
+.hero-role {
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0;
+  color: #475569;
+}
+
+/* Página /about/ — paleta corporativa */
+.about-back {
+  margin: 0 0 2rem;
+  font-size: 0.95rem;
+}
+
+.about-section {
+  margin-bottom: 3rem;
+}
+
+.about-text p,
+.about-list li {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.about-text p {
+  margin: 0 0 1rem;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-list {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.about-list li + li {
+  margin-top: 0.75rem;
+}
+
+.about-find {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0 0 1.5rem;
+  text-align: center;
+}
+
+.social-icon.instagram-social-icon:hover {
+  border-color: #fbcfe8;
+}
+
 /* Bitácora featured section — paleta editorial (Sub-fase B.2) */
 :root {
   --bitacora-bg: #f4f1e1;
