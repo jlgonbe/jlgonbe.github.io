@@ -1,8 +1,14 @@
 {
-  "source": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fbitacoradeuningenierodesoftware.substack.com%2Ffeed",
-  "updated_at": "2026-12-05T15:19:06.240Z",
+  "source": "https://bitacoradeuningenierodesoftware.substack.com/feed",
+  "updated_at": "2026-12-06T15:22:48.121Z",
   "count": 3,
   "posts": [
+    {
+      "title": "Cuando el buen empleado deja de hablar, ya es tarde",
+      "link": "https://bitacoradeuningenierodesoftware.substack.com/p/cuando-el-buen-empleado-deja-de-hablar",
+      "pubDate": "2026-12-06T09:00:31.000Z",
+      "description": "Yo fui el que se calló, y no me di cuenta hasta que mis compañeros me lo dijeron."
+    },
     {
       "title": "El día que nuestro sistema cayó y no nos enteramos",
       "link": "https://bitacoradeuningenierodesoftware.substack.com/p/el-dia-que-nuestro-sistema-cayo-y",
@@ -14,12 +20,6 @@
       "link": "https://bitacoradeuningenierodesoftware.substack.com/p/acabo-el-dia-con-la-cabeza-a-punto",
       "pubDate": "2026-11-01T09:00:54.000Z",
       "description": "Lanzo 3 o 4 agentes a la vez y lo que me revienta es revisar. Por eso he decidido frenar."
-    },
-    {
-      "title": "Hice una app que funcionaba y no tenía ni idea de cómo",
-      "link": "https://bitacoradeuningenierodesoftware.substack.com/p/hice-una-app-que-funcionaba-y-no",
-      "pubDate": "2026-10-18T08:02:08.000Z",
-      "description": "La monté con IA en una hora. Lo difícil llegó cuando me preguntaron cómo la había hecho."
     }
   ]
 }
