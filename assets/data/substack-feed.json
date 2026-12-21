@@ -1,8 +1,14 @@
 {
   "source": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fbitacoradeuningenierodesoftware.substack.com%2Ffeed",
-  "updated_at": "2026-12-20T11:45:47.191Z",
+  "updated_at": "2026-12-21T14:31:14.082Z",
   "count": 3,
   "posts": [
+    {
+      "title": "¿Tu plan de go live cabe en una slide?",
+      "link": "https://bitacoradeuningenierodesoftware.substack.com/p/tu-plan-de-go-live-cabe-en-una-slide",
+      "pubDate": "2026-12-20T09:01:24.000Z",
+      "description": "El mío sí. Datos corregidos a mano en producción y seis meses de hypercare porque nadie se fiaba."
+    },
     {
       "title": "Cuando el buen empleado deja de hablar, ya es tarde",
       "link": "https://bitacoradeuningenierodesoftware.substack.com/p/cuando-el-buen-empleado-deja-de-hablar",
@@ -14,12 +20,6 @@
       "link": "https://bitacoradeuningenierodesoftware.substack.com/p/el-dia-que-nuestro-sistema-cayo-y",
       "pubDate": "2026-11-15T10:01:39.000Z",
       "description": "Cientos de usuarios abriendo tickets y nosotros sin saberlo. Lo que me enseñó rotar en soporte."
-    },
-    {
-      "title": "Acabo el día con la cabeza a punto de explotar",
-      "link": "https://bitacoradeuningenierodesoftware.substack.com/p/acabo-el-dia-con-la-cabeza-a-punto",
-      "pubDate": "2026-11-01T09:00:54.000Z",
-      "description": "Lanzo 3 o 4 agentes a la vez y lo que me revienta es revisar. Por eso he decidido frenar."
     }
   ]
 }
